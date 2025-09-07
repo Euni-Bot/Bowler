@@ -164,6 +164,10 @@ class Query:
                 {power_name}
                 module_access=trailer< any* >*
             >
+        |
+            decorator< '@' module_name='{name}' any* >
+        |
+            decorator< '@' module_name=dotted_name< {dotted_name} any* > any* >
         )
     """
     )
